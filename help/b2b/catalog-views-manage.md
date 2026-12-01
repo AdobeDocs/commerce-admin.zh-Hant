@@ -3,6 +3,7 @@ title: 管理目錄檢視設定
 description: 瞭解如何檢閱為B2B共用目錄建立的Adobe Commerce Optimizer目錄檢視，並指派可保護它們的受限制存取金鑰。
 feature: B2B, Companies, Catalog Management
 last-update: 2026-11-11
+badgePaas: label="僅限PaaS" type="Informative" url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -33,16 +34,16 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: eb34ebcf7dbe70738bad8105abfc4c48d9c9a143
+source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # 管理目錄檢視設定
 
 >[!NOTE]
 >
->本主題說明如何使用B2B的Commerce Connector進行Adobe Commerce Optimizer部署的目錄檢視實作。 如果您使用Adobe Commerce as a Cloud Service搭配銷售服務及可撰寫的目錄資料模型(CCDM)，請參閱&#x200B;_使用CCDM的銷售服務指南_&#x200B;中的設定[目錄檢視](../optimizer/setup/catalog-view.md)。
+>本主題說明如何使用B2B的Commerce Connector進行Adobe Commerce Optimizer部署的目錄檢視實作。 如果您正在搭配銷售服務及可撰寫的目錄資料模型(CCDM)使用Adobe Commerce as a Cloud Service，請參閱&#x200B;_搭配銷售服務與CCDM指南_&#x200B;中的[管理B2B共用目錄的目錄檢視](../optimizer/setup/catalog-view.md#b2b-catalog-views)。
 
 安裝[!DNL Adobe Commerce Optimizer Connector for B2B]擴充功能後，[目錄檢視]頁面會列出為自訂共用目錄建立的[!DNL Adobe Commerce Optimizer] [目錄檢視投影](https://experienceleague-review.adobe.com/en/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection){target="_blank"}。  _投影_&#x200B;是聯結器將共用目錄資料同步到[!DNL Adobe Commerce Optimizer]時建立的目錄檢視。 聯結器會為共用目錄中的每個存放區檢視建立個別的投影，因此共用目錄可以有多個目錄檢視。 在店面體驗中，這些目錄檢視僅供指派給相關共用目錄的公司存取。
 
