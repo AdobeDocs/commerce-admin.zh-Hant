@@ -1,9 +1,9 @@
 ---
 title: 目錄檢視
-description: 瞭解什麼是目錄檢視，以及如何建立檢視，以依業務結構、原則和定價組織您的產品目錄。
+description: 瞭解什麼是目錄檢視，以及如何為B2C和B2B專案建立目錄檢視，以依業務結構、原則和定價組織您的產品目錄。
 role: Admin, Developer
 recommendations: noCatalog
-badgeSaas: label="僅限SaaS" type="Positive" url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於以CCDM布建的Adobe Commerce as a Cloud Service執行個體（Adobe管理的SaaS基礎結構）。"
+badgeSaas: label="僅限SaaS" type="Positive" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於以CCDM布建的Adobe Commerce as a Cloud Service執行個體（Adobe管理的SaaS基礎結構）。"
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8fbcfcdeb13c452a45e872d939e129703ac5abab
+source-git-commit: e0d8136c987c9896a5474ed390b54917023f21b7
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -65,23 +65,23 @@ Commerce Foundation依然是產品和價格的真實來源。 產品與價格資
 
 1. 登入Unified Experience中的[Commerce管理員](../../getting-started/admin-unified-experience.md)，然後選取以CCDM布建的Adobe Commerce as a Cloud Service執行個體。
 1. 在左側導覽中，前往&#x200B;**[!UICONTROL Catalog]** > **[!UICONTROL Catalog Views]**。
-1. 選取&#x200B;**[!UICONTROL Create catalog view]**。
+1. Select **[!UICONTROL Create catalog view]**。
 1. 輸入目錄檢視的名稱。
-1. 選取店面內容的[目錄來源](catalog-sources.md)。
+1. Select店面內容的[目錄來源](catalog-sources.md)。
 1. 將相關的[原則](policies.md)與目錄檢視產生關聯。
 1. 透過[設定價格簿可用性](pricebooks.md)，將相關價格簿與目錄檢視建立關聯。
 1. 建立目錄檢視。
 
-## B2B目錄檢視
+## 管理B2B分割槽目錄的目錄檢視
 
-針對B2B實作，原生同步會從Commerce Foundation的B2B設定產生目錄檢視、原則和價格手冊。 在Commerce Foundation中管理基礎B2B目錄和公司關係，而非在CCDM中手動建立重複結構。
+針對B2B實作，原生同步會從B2B公司產生目錄檢視、原則和價格手冊，以及Commerce Foundation中的共用目錄設定。 在Commerce Foundation中管理基礎B2B目錄和公司關係，而非在CCDM中手動建立重複結構。
 
 如需設定指示，請參閱[建立共用目錄](../../b2b/catalog-shared-create.md)和[將公司指派給共用目錄](../../b2b/catalog-shared-assign-companies.md)。
 
 設定B2B關係之後：
 
 1. 確認[同步處理](data-sync.md)已完成。
-2. 檢閱在[Unified Experience中的Commerce Admin &#x200B;](../../getting-started/admin-unified-experience.md)中產生的目錄檢視、[原則](policies.md)和[價格手冊](pricebooks.md)。
+2. 檢閱在[Unified Experience中的Commerce Admin ](../../getting-started/admin-unified-experience.md)中產生的目錄檢視、[原則](policies.md)和[價格手冊](pricebooks.md)。
 3. 確認店面會顯示公司的預期產品分類與定價。
 4. 測試加入購物車、購物車和結帳，以確認產品可用性和交易定價符合預期的B2B設定。
 
@@ -127,7 +127,7 @@ Commerce Foundation依然是產品和價格的真實來源。 產品與價格資
 
 ## 相關內容
 
-- [Adobe Commerce as a Cloud Service快速入門](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/getting-started)
+- [Adobe Commerce as a Cloud Service快速入門](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/getting-started)
 - [Adobe Commerce B2B共用目錄概觀](../../b2b/catalog-shared.md)
-- [Adobe Commerce as a Cloud Service發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes)
+- [Adobe Commerce as a Cloud Service發行說明](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/release-notes)
 - [目錄同步](data-sync.md)
