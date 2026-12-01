@@ -2,9 +2,9 @@
 title: AI產品探索發行說明
 description: 如需目錄和PDP擴充功能、修正、升級指引、支援的Commerce版本和已知問題，請檢閱AI產品探索發行說明。
 feature: Release Notes
-source-git-commit: ed404fb8515374a33116ccc811c96548fb14dd35
+source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
 workflow-type: tm+mt
-source-wordcount: '734'
+source-wordcount: '763'
 ht-degree: 0%
 ---
 # AI產品探索發行說明
@@ -17,11 +17,19 @@ ht-degree: 0%
 
 ## 發行版本2.1.3 {#release-2-1-3}
 
-*2026年11月30日*
+*2026年11月26日*
 
 在PHP 8.3到8.5上[!BADGE 支援]{type=Informative tooltip="支援"} [!DNL Adobe Commerce] 2.4.9、2.4.8和2.4.7。[!DNL Adobe Commerce as a Cloud Service]
 
 2.1.3版將產品詳細資料頁面擴充與目錄擴充結合為名為&#x200B;**AI產品探索**&#x200B;的新管理功能表專案。 此外，支援延伸至[!DNL Adobe Commerce as a Cloud Service]。
+
+### 新功能 {#new-features-2-1-3}
+
+![新的](../assets/new.svg) **產品詳細資料頁面擴充功能一般可用**。
+
+### 修正和改良 {#fixes-2-1-3}
+
+![已修正問題](../assets/fix.svg) **[!DNL Adobe Brand Visibility]命名** — 在產品編輯頁面上，擴充屬性下的核取方塊現在顯示&#x200B;**[!UICONTROL Override Adobe Brand Visibility provided]**。
 
 ## 發行版本2.1.2 {#release-2-1-2}
 

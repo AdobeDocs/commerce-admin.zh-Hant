@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 43d0b6e49ef882ec365442c8f4f720af0080feea
+source-git-commit: 9036174783322b99f30951561e34fb21e211e32e
 workflow-type: tm+mt
-source-wordcount: '3172'
+source-wordcount: '3151'
 ht-degree: 0%
 ---
 # 目錄擴充
@@ -132,11 +132,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->**[!UICONTROL AI Product Discovery]**&#x200B;功能表也列出&#x200B;**[!UICONTROL Product Details Page Enrichment (Beta)]**。 產品詳細資料頁面擴充功能處於測試版，尚未正式發佈。
-
->[!NOTE]
->
->**[!UICONTROL AI Product Discovery]**&#x200B;功能表也列出&#x200B;**[!UICONTROL Product Details Page Enrichment (Beta)]**。 產品詳細資料頁面擴充功能處於測試版，尚未正式發佈。
+>**[!UICONTROL AI Product Discovery]**&#x200B;功能表也會列出&#x200B;**[!UICONTROL Product Details Page Enrichment]**，您可在此檢閱產品詳細資料頁面的擴充建議。
 
 ### 設定目錄擴充 {#configure-catalog-enrichment}
 
@@ -191,13 +187,13 @@ ht-degree: 0%
 
 若要部署已核准的建議，請執行下列動作：
 
-1. 選取&#x200B;**[!UICONTROL Current Suggestions]**。
+1. Select **[!UICONTROL Current Suggestions]**。
 1. 按一下URL或SKU列的展開控制項，以顯示建議的產品名稱和產品說明更新。
 1. 檢閱建議，並確認其符合您的銷售和SEO策略。
 
 您可以在部署建議之前對其進行編輯，如果建議不符合您的策略，則將其移至&#x200B;**[!UICONTROL Ignored Suggestions]**。
 
-1. 選取URL或SKU要更新的列。
+1. Select要更新的URL或SKU列。
 1. 按一下&#x200B;**[!UICONTROL Deploy optimizations]**&#x200B;並確認。
 
 核准的名稱和描述變更會像其他產品更新一樣儲存到您的[!DNL Adobe Commerce]目錄。
@@ -219,7 +215,7 @@ ht-degree: 0%
 
    產品表單會顯示擴充的產品名稱及/或說明。
 
-1. 可選：如果您要保留手動輸入的名稱，請選取&#x200B;**[!UICONTROL Override Catalog Agent provided Product Name]**。
+1. 選用：如果您要保留手動輸入的名稱，請改為使用Select **[!UICONTROL Override Catalog Agent provided Product Name]**。
 
    手動覆寫會影響建議與目錄保持同步的方式。 如需詳細資訊，請參閱[管理員中的手動覆寫](#manual-override-in-the-admin)。
 
@@ -227,7 +223,7 @@ ht-degree: 0%
 
    當您套用說明變更時，就會顯示擴充說明。
 
-1. 可選：如果您要保留手動輸入的描述，請選取&#x200B;**[!UICONTROL Override Catalog Agent provided Description]**。
+1. 選用：如果您要保留手動輸入的說明，請改為使用Select **[!UICONTROL Override Catalog Agent provided Description]**。
 
 手動覆寫會影響建議與目錄保持同步的方式。 如需詳細資訊，請參閱[管理員中的手動覆寫](#manual-override-in-the-admin)。
 
