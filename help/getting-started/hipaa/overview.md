@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ae2baff593e99593826d93101aba6a7f7e5d36bb
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: 2658
+source-wordcount: '2660'
 ht-degree: 1%
-
 ---
-
 # Adobe Commerce的HIPAA整備程度
 
 {{ee-feature}}
@@ -354,4 +352,4 @@ HIPAA整備模組預設會停用下列功能。 商家可以自行承擔啟用�
 
 - **[進階報告服務設定](../../getting-started/business-intelligence.md)** — 此設定已停用，以防止將PHI用於分析和報告。
 
-- **[目錄擴充](../../catalog/catalog-enrichment.md)** — 此功能已停用，因為它依賴非HIPAA就緒的AI服務（[!DNL Commerce Catalog Agent]和[!DNL Adobe LLM Optimizer]），這些服務會分析超出HIPAA就緒界限的店面和目錄訊號。 啟用此功能可能會將PHI公開給Adobe的HIPAA就緒服務未涵蓋的系統。
+- **[目錄和PDP擴充](../../ai-product-discovery/guide-overview.md)** — 此功能已停用，因為它依賴未符合HIPAA標準的AI服務（[!DNL Commerce Catalog Agent]和[!DNL Adobe Brand Visibility]），這些服務會分析不符合HIPAA標準的店面和目錄訊號。 啟用此功能可能會將PHI公開給Adobe的HIPAA就緒服務未涵蓋的系統。
