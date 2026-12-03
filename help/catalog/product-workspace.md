@@ -34,18 +34,14 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '492'
+source-wordcount: '467'
 ht-degree: 0%
 ---
 # 產品工作區
 
-所有產品型別的產品工作區基本上相同，不過欄位選擇會根據使用的屬性集而改變。 產品屬性位於表單頂端，其後是產品資訊的可展開區段。 第一次儲存新產品時，_[!UICONTROL Store View]_&#x200B;選擇器會出現在表單的左上方。
-
->[!NOTE]
->
->套用的目錄擴充更新會出現在表單頂端的產品名稱和&#x200B;**[!UICONTROL Content]**&#x200B;區段中。 如需詳細資訊，請參閱[目錄擴充](catalog-enrichment.md)。
+所有產品型別的產品工作區基本上相同，不過欄位選擇會根據使用的屬性集而改變。 產品屬性位於表單頂端，其後是產品資訊的可展開區段。 第一次儲存新產品時，_[!UICONTROL Store View]_選擇器會出現在表單的左上方。
 
 ![產品工作區](./assets/product-workspace-ee.png){width="700" zoomable="yes"}
 
@@ -72,7 +68,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Save]功能表
 
-_[!UICONTROL Save]_&#x200B;功能表包含數個選項，可讓您儲存並繼續、儲存並建立產品、儲存並複製產品，或儲存並關閉。
+_[!UICONTROL Save]_功能表包含數個選項，可讓您儲存並繼續、儲存並建立產品、儲存並複製產品，或儲存並關閉。
 
 ![儲存功能表](./assets/product-save-menu.png){width="600" zoomable="yes"}
 
@@ -81,7 +77,7 @@ _[!UICONTROL Save]_&#x200B;功能表包含數個選項，可讓您儲存並繼�
 | [!UICONTROL Save] | 儲存目前的產品並繼續運作。 |
 | [!UICONTROL Save & New] | 儲存並關閉目前的產品，然後根據相同的產品型別和範本開始新產品。 |
 | [!UICONTROL Save & Duplicate] | 儲存並關閉目前的產品，然後開啟新的重複復本。 |
-| [!UICONTROL Save & Close] | 儲存目前的產品並返回&#x200B;_[!UICONTROL Products]_&#x200B;工作區。 |
+| [!UICONTROL Save & Close] | 儲存目前的產品並返回&#x200B;_[!UICONTROL Products]_工作區。 |
 
 {style="table-layout:auto"}
 

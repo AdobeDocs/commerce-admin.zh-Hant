@@ -29,18 +29,14 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '325'
+source-wordcount: '302'
 ht-degree: 0%
 ---
 # 產品設定 — [!UICONTROL Content]
 
-_[!UICONTROL Content]_&#x200B;區段可用來輸入及編輯出現在產品頁面上的主要產品說明。 此簡短描述可用於大多數RSS摘要，也可能出現在目錄清單中，視[佈景主題](../content-design/themes.md)而定。
-
->[!NOTE]
->
->目錄擴充可將AI建議的更新套用至本區段中的產品名稱和詳細說明。 如需詳細資訊，請參閱[目錄擴充](catalog-enrichment.md)。
+_[!UICONTROL Content]_區段可用來輸入及編輯出現在產品頁面上的主要產品說明。 此簡短描述可用於大多數RSS摘要，也可能出現在目錄清單中，視[佈景主題](../content-design/themes.md)而定。
 
 ## 在[!DNL Page Builder]中新增產品說明
 
@@ -58,7 +54,7 @@ _[!UICONTROL Content]_&#x200B;區段可用來輸入及編輯出現在產品頁�
 
 ## [!DNL Page Builder]預覽
 
-當您展開現有產品的&#x200B;_[!UICONTROL Content]_&#x200B;區段（其中包含以[!DNL Page Builder]建立的內容）時，它會顯示產品頁面中所顯示的&#x200B;**[!UICONTROL Description]**&#x200B;內容預覽。 按一下&#x200B;**[!UICONTROL Edit with Page Builder]**&#x200B;開啟[!DNL Page Builder]工作區，您可以在其中進行任何必要的更新。
+當您展開現有產品的&#x200B;_[!UICONTROL Content]_區段（其中包含以[!DNL Page Builder]建立的內容）時，它會顯示產品頁面中所顯示的&#x200B;**[!UICONTROL Description]**內容預覽。 按一下&#x200B;**[!UICONTROL Edit with Page Builder]**開啟[!DNL Page Builder]工作區，您可以在其中進行任何必要的更新。
 
 ![描述預覽](../page-builder/assets/pb-product-category-content-preview.png){width="600" zoomable="yes"}
 
