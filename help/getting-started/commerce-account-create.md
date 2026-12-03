@@ -107,7 +107,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->建立帳戶之後，Adobe建議您為Adobe ID](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html)設定[兩步驟驗證。
+>建立帳戶之後，Adobe建議您為Adobe ID[&#128279;](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html)設定兩步驟驗證。
 
 ## 登入您的[!DNL Commerce]帳戶 {#sign-in-to-your-commerce-account}
 
@@ -171,7 +171,7 @@ ht-degree: 0%
 
 [!DNL Commerce]組織是Adobe Experience League支援中的實體，您的[!DNL Commerce]帳戶和支援權益已建立關聯。 當您提交或管理[!DNL Commerce]個支援案例時，請Select組織。
 
-- 如果您不是帳戶擁有者，請[先建立您的 [!DNL Commerce] 帳戶](#create-a-commerce-account)，然後要求帳戶擁有者授與您共用存取權[](#providing-shared-access-to-your-commerce-account)，這樣您才能有限地存取帳戶。
+- 如果您不是帳戶擁有者，請[先建立您的 [!DNL Commerce] 帳戶](#create-a-commerce-account)，然後要求帳戶擁有者授與您共用存取權[&#128279;](#providing-shared-access-to-your-commerce-account)，這樣您才能有限地存取帳戶。
 - 如果帳戶擁有者自2022年8月起尚未登入，則他們必須使用與其MAGE ID相同的電子郵件地址來建立Adobe ID。 使用者必須先將Adobe ID連結至MAGE ID，才能授與共用存取權。 檢視[登入您的 [!DNL Commerce] 帳戶](#sign-in-to-your-commerce-account)。
 - 如果帳戶擁有者已離開公司、無法再存取該帳戶，或您需要將該帳戶轉寄到其他電子郵件地址，請使用[帳戶轉寄程式](commerce-account-transfer.md)將擁有權移至新的連絡人或電子郵件地址。
 - 如果您在提交[支援案例](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)時找不到您的[!DNL Commerce]組織，請檢查下列專案：
