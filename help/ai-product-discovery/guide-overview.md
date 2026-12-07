@@ -2,9 +2,9 @@
 title: AI產品探索
 description: 瞭解[!DNL Adobe Commerce]目錄擴充和PDP擴充如何解決結構化產品資料與以購物者為重點的復本之間的差距，以進行AI產品探索。
 role: Admin, User, Leader
-source-git-commit: f2cf82dad7ec3c86a3b9a0a5635556ac2e77dd05
+source-git-commit: 1289923f2ce126f0b4dd018715258b3afbf9cb1c
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '893'
 ht-degree: 0%
 ---
 # AI產品探索
@@ -18,6 +18,10 @@ ht-degree: 0%
 - [!DNL Adobe Commerce]個負責目錄資料、服務及管理員存取的管理員。
 
 ## 為什麼產品探索很重要
+
+觀看以下影片，瞭解產品探索為何重要，以及如何使用Adobe Commerce來改善AI代理程式如何存取、瞭解產品並將其與購物者意圖比對。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3492287)
 
 購物者通常會描述需求、用途或偏好設定，而非搜尋確切的產品名稱或技術屬性。 為了將這些請求與相關產品進行比對，AI代理商需要產品資訊對購物者來說既結構化又有意義。
 
