@@ -21,7 +21,7 @@ ht-degree: 0%
 
 觀看以下影片，瞭解產品探索為何重要，以及如何使用Adobe Commerce來改善AI代理程式如何存取、瞭解產品並將其與購物者意圖比對。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492332?captions=chi_hant)
 
 購物者通常會描述需求、用途或偏好設定，而非搜尋確切的產品名稱或技術屬性。 為了將這些請求與相關產品進行比對，AI代理商需要產品資訊對購物者來說既結構化又有意義。
 
