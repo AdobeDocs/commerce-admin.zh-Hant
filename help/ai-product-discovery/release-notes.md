@@ -2,9 +2,9 @@
 title: AI產品探索發行說明
 description: 如需目錄和PDP擴充功能、修正、升級指引、支援的Commerce版本和已知問題，請檢閱AI產品探索發行說明。
 feature: Release Notes
-source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
+source-git-commit: 35b6eb0dd9e986bb61c5399873d7e0582f177b67
 workflow-type: tm+mt
-source-wordcount: '763'
+source-wordcount: '890'
 ht-degree: 0%
 ---
 # AI產品探索發行說明
@@ -14,6 +14,22 @@ ht-degree: 0%
 ![新](../assets/new.svg)新功能
 ![已修正問題](../assets/fix.svg)修正和改良
 ![已知問題](../assets/bug.svg)已知問題
+
+## 發行版本2.1.4 {#release-2-1-4}
+
+*2026年12月8日*
+
+在PHP 8.3到8.5上[!BADGE 支援]{type=Informative tooltip="支援"} [!DNL Adobe Commerce] 2.4.9、2.4.8和2.4.7。
+
+2.1.4版修正了從商店基本URL以外的其他主機或連線埠為管理員提供管理服務時，使用Adobe ID登入的問題。
+
+### 修正和改良 {#fixes-2-1-4}
+
+![已修正問題&#x200B;](../assets/fix.svg)**使用自訂管理員URL進行Adobe ID登入** — 現在當管理員URL使用與商店的基本URL不同的主機或連線埠時，您可以使用您的Adobe ID登入。 先前，登入失敗，錯誤為`This page must be opened by the catalog-enrichment component.`。不需要變更設定。
+
+>[!IMPORTANT]
+>
+>如果您的主題覆寫目錄擴充擴充擴充功能的`app.phtml`範本，請更新主題以將請求傳遞至`CommerceServicesConfig::getCommerceBaseUrl()`，如同擴充功能範本所做的一樣。 若沒有該變更，升級後目錄擴充頁面將無法載入。
 
 ## 發行版本2.1.3 {#release-2-1-3}
 
