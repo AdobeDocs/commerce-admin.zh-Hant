@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: fe1b5eaa3b540d86c6657616eaa7d16accb9116e
 workflow-type: tm+mt
-source-wordcount: '2339'
+source-wordcount: '2736'
 ht-degree: 0%
 ---
 # 優惠券代碼
@@ -107,7 +107,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->[!BADGE 僅限PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}在您建立優惠券之前，請使用`bin/magento cron:run`命令確認cron正在執行。 如需詳細資訊，請參閱&#x200B;_組態指南_&#x200B;中命令列[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line)的執行cron。
+>[!BADGE 僅限PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於雲端專案（Adobe管理的PaaS基礎結構）和內部部署專案的Adobe Commerce 。"}在您建立優惠券之前，請使用`bin/magento cron:run`命令確認cron正在執行。 如需詳細資訊，請參閱&#x200B;_組態指南_&#x200B;中命令列](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line)的[執行cron。
 
 ### 方法1：建立特定抵用券
 
@@ -154,7 +154,7 @@ ht-degree: 0%
 
      **選項2：**&#x200B;指派給現有的更新：
 
-     - 選取&#x200B;**[!UICONTROL Assign to Another Update]**。
+     - Select **[!UICONTROL Assign to Another Update]**。
 
      - 在清單中找到更新，然後按一下&#x200B;**[!UICONTROL Select]**。
 
@@ -213,21 +213,27 @@ ht-degree: 0%
 
 您可以選取檔案格式並按一下&#x200B;**[!UICONTROL Export]**，將優惠券代碼匯出為CSV或Excel XML檔案。
 
-若要刪除優惠券代碼，請從清單中選取一或多個代碼。 從&#x200B;**[!UICONTROL Actions]**&#x200B;選取器中選取`Delete`，然後按一下&#x200B;**[!UICONTROL Submit]**。
+若要刪除優惠券代碼，請從清單中選取一或多個代碼。 從&#x200B;**[!UICONTROL Actions]**&#x200B;選擇器中的Select `Delete`，然後按一下&#x200B;**[!UICONTROL Submit]**。
 
 ### 方法3：自訂抵用券代碼
 
-僅[!BADGE SaaS]{type=Positive url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於Adobe Commerce as a Cloud Service和Adobe Commerce Optimizer專案（Adobe管理的SaaS基礎結構）。"}
+僅[!BADGE SaaS]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="僅適用於Adobe Commerce as a Cloud Service和Adobe Commerce Optimizer專案（Adobe管理的SaaS基礎結構）。"}
 
 建立[購物車價格規則](price-rules-cart.md)後，您可以手動將自訂優惠券代碼新增至規則。
 
-1. 在&#x200B;_Admin_&#x200B;側邊欄上，前往&#x200B;**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;並選取您要新增自訂優惠券代碼的規則。
+1. 在&#x200B;_Admin_&#x200B;側邊欄上，前往&#x200B;**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**並選取您要新增自訂優惠券代碼的規則。
 
-1. 展開&#x200B;**[!UICONTROL Manage Coupon Codes]**&#x200B;區段，然後按一下&#x200B;**[!UICONTROL Add Coupon Code]**。
+1. 展開&#x200B;**[!UICONTROL Manage Coupon Codes]**&#x200B;區段，然後按一下&#x200B;**[!UICONTROL Add Custom Coupon]**。
+
+   網格包含&#x200B;**[!UICONTROL Expiration]**&#x200B;欄，顯示每個優惠券在存放區時區的到期日。 您可以依此欄篩選及排序網格。
 
    ![自訂優惠券代碼](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
 
-1. 在&#x200B;**[!UICONTROL Add Custom Coupon]**&#x200B;對話方塊中，輸入您要用於購物車價格規則的優惠券代碼，然後按一下&#x200B;**[!UICONTROL Save]**。
+1. 在&#x200B;**[!UICONTROL Add Custom Coupon]**&#x200B;對話方塊中，輸入您要用於購物車價格規則的優惠券代碼。
+
+1. （選擇性）如果規則已啟用&#x200B;**[!UICONTROL Use individual coupon expiration dates]**，請使用&#x200B;_行事曆_ （![行事曆圖示](../assets/icon-calendar.png)）為優惠券選擇&#x200B;**[!UICONTROL Expiration Date]**。 日期和時間在商店的時區內。 讓欄位留空以取得沒有到期日的優惠券。
+
+1. 按一下&#x200B;**[!UICONTROL Save]**。
 
    ![新增優惠券代碼](./assets/add-custom-coupon.png){width="600" zoomable="yes"}
 
@@ -235,7 +241,7 @@ ht-degree: 0%
 
 若要刪除自訂優惠券代碼，請在格線中選取要刪除的代碼，然後從&#x200B;**[!UICONTROL Actions]**&#x200B;選取器中選取&#x200B;**[!UICONTROL Delete]**。
 
-若要編輯自訂優惠券代碼或檢視使用詳細資料，請按一下&#x200B;**[!UICONTROL Actions]**&#x200B;欄中的&#x200B;**[!UICONTROL Edit]**。
+若要編輯自訂優惠券代碼、變更其到期日或檢視使用詳細資料，請按一下&#x200B;**[!UICONTROL Actions]**&#x200B;欄中的&#x200B;**[!UICONTROL Edit]**。
 
 <InlineAlert variant="info" slots="text"/>
 
@@ -243,11 +249,28 @@ ht-degree: 0%
 
 ![編輯優惠券代碼](./assets/edit-coupon-code.png){width="600" zoomable="yes"}
 
+當您匯出優惠券代碼時，檔案會包含`Expiration (UTC)`欄，每個優惠券的到期日為UTC。
+
+#### 優惠券到期日
+
+依預設，購物車價格規則的所有優惠券代碼會在規則的&#x200B;**[!UICONTROL To]**&#x200B;日期到期。 若要在不同時間結束個別自訂優惠券代碼（例如，結束時間早於社群媒體代碼的電子郵件促銷活動代碼），請在[規則設定](price-rules-cart-create.md#step-1-add-a-rule)中開啟&#x200B;**[!UICONTROL Use individual coupon expiration dates]**。 此選項適用於設定為`Specific Coupon`且已關閉&#x200B;**[!UICONTROL Use Auto Generation]**&#x200B;的&#x200B;**[!UICONTROL Coupon]**&#x200B;規則。
+
+![使用個別優惠券到期日](./assets/price-rule-cart-coupon-settings-ee.png){width="600" zoomable="yes"}
+
+開啟選項時：
+
+- 每個自訂抵用券代碼會在到期日或規則的&#x200B;**[!UICONTROL To]**&#x200B;日期（以先到者為準）停止運作。 晚於規則&#x200B;**[!UICONTROL To]**&#x200B;日期的到期日無效。
+- 沒有到期日的優惠券代碼遵循規則的&#x200B;**[!UICONTROL From]**&#x200B;和&#x200B;**[!UICONTROL To]**&#x200B;日期。
+- 無法儲存過去的到期日期。
+- 規則的主要優惠券代碼沒有自己的到期日。
+
+停用此選項時，會儲存但不會強制使用抵用券到期日，而且所有抵用券代碼都會依循規則的日期。
+
 #### 大量匯入自訂優惠券代碼
 
-如果您有預先定義的優惠券代碼清單，可以從CSV檔案將它們附加至購物車價格規則，而不是分別新增每個代碼。 CSV檔案應該包含一欄和優惠券代碼。
+如果您有預先定義的優惠券代碼清單，可以從CSV檔案將它們附加至購物車價格規則，而不是分別新增每個代碼。 CSV檔案可以包含一欄和抵用券代碼，或包含每個代碼的選擇性到期日。
 
-1. 在&#x200B;_管理員_&#x200B;側邊欄上，前往&#x200B;**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;並選取您要將自訂優惠券代碼匯入其中的規則。
+1. 在&#x200B;_管理員_&#x200B;側邊欄上，前往&#x200B;**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**並選取您要將自訂優惠券代碼匯入其中的規則。
 
 1. 展開&#x200B;**[!UICONTROL Manage Coupon Codes]**&#x200B;區段，然後按一下&#x200B;**[!UICONTROL Import]**。
 
@@ -268,6 +291,30 @@ ht-degree: 0%
 
    {style="table-layout:auto"}
 
+   若要設定到期日，請新增含有`code`欄和`expiration_date`欄的標題列。 包含多欄的檔案必須包含標題列。 會忽略其他欄。
+
+   | 欄 | 說明 |
+   |--------|-------------|
+   | `code` | 必填。 優惠券代碼。 |
+   | `expiration_date` | 選填。 到期日為UTC，格式為`YYYY-MM-DD`或`YYYY-MM-DD HH:MM:SS`。 沒有時間的日期將於當天結束時(`23:59:59` UTC)到期。 讓抵用券的值保持空白，不設其本身的到期日。 |
+
+   {style="table-layout:auto"}
+
+   範例：
+
+   ```csv
+   code,expiration_date
+   NEWSLETTER10,2027-04-15
+   INFLUENCER10,2027-04-30 18:00:00
+   VIP10,
+   ```
+
+   >[!NOTE]
+   >
+   >到期日只有在規則啟用&#x200B;**[!UICONTROL Use individual coupon expiration dates]**&#x200B;時才會強制執行。 停用此選項時，日期會匯入但未強制執行，且匯入結果會顯示通知。
+   >
+   >日期在過去的列不會匯入，且會報告為無效。 日期格式無效的列也不會匯入。 已存在的程式碼會略過，而且不會更新其到期日期。
+
    選取檔案後，對話方塊會顯示&#x200B;**[!UICONTROL Preview]**，其中顯示準備匯入的程式碼數目，以及檔案中第一個程式碼的範例。
 
    ![匯入優惠券對話方塊](./assets/import-custom-coupons.png){width="600" zoomable="yes"}
@@ -276,7 +323,7 @@ ht-degree: 0%
 
    ![匯入優惠券結果](./assets/import-coupons-result.png){width="600" zoomable="yes"}
 
-若要監視匯入的進度和詳細結果，請按一下&#x200B;**[!UICONTROL View progress in Bulk Actions Log]**，或移至&#x200B;**[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**。 每個匯入都會顯示為&#x200B;**[!UICONTROL Bulk Actions]**&#x200B;中的單一專案，並選取一個專案。
+若要監視匯入的進度和詳細結果，請按一下&#x200B;**[!UICONTROL View progress in Bulk Actions Log]**，或移至&#x200B;**[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**。 每個匯入都會顯示為&#x200B;**[!UICONTROL Bulk Actions]**中的單一專案，並選取一個專案。
 
 ## 優惠券報告
 
