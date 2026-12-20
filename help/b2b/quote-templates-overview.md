@@ -42,9 +42,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1241'
 ht-degree: 0%
 ---
 # 報價範本使用案例和工作流程
@@ -84,9 +84,7 @@ ht-degree: 0%
 
   ![賣家從Admin](./assets/quote-template-create-from-grid.png){width="700" zoomable="yes"}的Quotes格線中起始買方報價
 
-  當賣家建立報價範本時，到期日（[!UICONTROL Valid until]日期欄位）預設為180天。 如果採購員建立了樣版，則到期日為空白。  採購員必須先設定到期日，才能將樣版送回採購員進行複查。
-
-  當賣家建立報價範本時，到期日（*[!UICONTROL Valid until]*&#x200B;日期欄位）預設為180天。 如果採購員建立了樣版，則到期日為空白。  採購員必須先設定到期日，才能將樣版送回採購員進行複查。
+  當賣家建立報價範本時，到期日（*[!UICONTROL Valid until]*&#x200B;日期欄位）預設為180天。 如果採購員建立了樣版，則到期日為空白。 買方必須先設定到期日，才能將範本傳回賣家複查。
 
 **步驟2：報價稽核與交涉（稽核）**
 

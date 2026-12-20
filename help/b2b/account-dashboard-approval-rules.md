@@ -31,9 +31,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '658'
+source-wordcount: '656'
 ht-degree: 0%
 ---
 # 採購單核准規則
@@ -61,7 +61,7 @@ ht-degree: 0%
 
 ## 核准規則設定
 
-B2B客戶擁有其角色[&#128279;](account-company-roles-permissions.md)所需的許可權，可以按一下其客戶帳戶左側面板中的&#x200B;**[!UICONTROL Approval Rules]**&#x200B;來設定核准規則，以強制執行公司原則。
+B2B客戶擁有其角色](account-company-roles-permissions.md)所需的[許可權，可以按一下其客戶帳戶左側面板中的&#x200B;**[!UICONTROL Approval Rules]**&#x200B;來設定核准規則，以強制執行公司原則。
 
 ![公司核准規則](./assets/approval-rules.png){width="700" zoomable="yes"}
 
@@ -71,7 +71,7 @@ B2B客戶擁有其角色[&#128279;](account-company-roles-permissions.md)所需�
 
 1. 如有需要，請將規則從&#x200B;**[!UICONTROL Enabled]**&#x200B;變更為&#x200B;**[!UICONTROL Disabled]**。
 
-   此規則已依預設啟用，但客戶可使用已停用的設定建立規則，然後在準備好強制執行時稍後再啟用。
+   預設會啟用規則，但客戶可使用停用的設定建立規則，然後在準備好強制執行時稍後啟用規則。
 
 1. 針對&#x200B;**[!UICONTROL Rule name]**，輸入規則的簡短但描述性名稱，例如`Orders less than $100`。
 
