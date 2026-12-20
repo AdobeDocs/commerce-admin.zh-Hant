@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1263'
 ht-degree: 0%
 ---
 # 安全性掃描
@@ -204,7 +204,11 @@ ht-degree: 0%
 
 1. 輸入您想要接收已完成掃描和安全更新通知的&#x200B;**[!UICONTROL Email Address]**。
 
-   ![電子郵件地址](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>只有設定網站掃描的帳戶才能在[安全性掃描器表板](https://account.magento.com/scanner/websites/grid/)中檢視其報告。 其他使用者可以設定自己的掃描，以線上上檢視報告。 若要透過電子郵件共用掃描報告，請在設定自動掃描時，於&#x200B;**[!UICONTROL Receive report notifications and security updates at]**&#x200B;欄位中指定收件者。
+
+    ！[電子郵件地址](./assets/scan-notification-email.png){width=&quot;400&quot; zoomable=&quot;yes&quot;}
 
 1. 完成時，按一下&#x200B;**[!UICONTROL Submit]**。
 

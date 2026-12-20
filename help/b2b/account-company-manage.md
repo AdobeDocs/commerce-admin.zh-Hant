@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7f68c3aa26f7be14a6a247ba8f7c8c032421b46
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
@@ -83,11 +83,11 @@ _[!UICONTROL Companies]_&#x200B;頁面列出所有目前的公司帳戶，無論
 
 - 選取公司帳戶記錄之&#x200B;**[!UICONTROL Action]**&#x200B;欄中的&#x200B;**[!UICONTROL Edit]**，檢視或變更個別公司帳戶的組態設定。
 
-  ![選取要套用至所選公司的動作](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
+  ![要套用至所選公司的Select動作](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
 
-- 使用網格上方[!UICONTROL Actions]控制項可用的選項，檢視或變更所選公司帳戶群組**
+- 使用網格上方[!UICONTROL Actions]控制項所提供的選項，檢視或變更所選公司帳戶的群組。
 
-  ![選取要套用至所選公司的動作](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
+  ![要套用至所選公司的Select動作](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
 
 如需套用每個動作的指示，請參閱下列章節。
 
@@ -120,7 +120,7 @@ _[!UICONTROL Companies]_&#x200B;頁面列出所有目前的公司帳戶，無論
 
 1. 在右邊的&#x200B;_動作_&#x200B;欄中，選取&#x200B;[!UICONTROL **編輯**]。
 
-1. 選取&#x200B;[!UICONTROL **帳戶資訊**]&#x200B;標籤。
+1. Select [!UICONTROL **帳戶資訊**]&#x200B;標籤。
 
 1. 將&#x200B;[!UICONTROL **客戶活動**]&#x200B;設定為`Yes`或`No`。
 
@@ -206,7 +206,7 @@ _[!UICONTROL Companies]_&#x200B;頁面列出所有目前的公司帳戶，無論
 
 1. 在網格中，尋找要編輯的公司記錄。
 
-1. 從&#x200B;_[!UICONTROL Action]_&#x200B;欄選取&#x200B;**[!UICONTROL Edit]**。
+1. 來自&#x200B;_[!UICONTROL Action]_&#x200B;欄的Select **[!UICONTROL Edit]**。
 
 1. 對公司資訊進行必要的變更。
 

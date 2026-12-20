@@ -36,9 +36,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '597'
+source-wordcount: '598'
 ht-degree: 0%
 ---
 # 共用目錄概觀
@@ -91,6 +91,6 @@ _[!UICONTROL Shared Catalogs]_&#x200B;頁面可讓您存取用來管理共用目
 | [!UICONTROL Customer Tax Class] | 指定給對應客戶群組的稅捐類別。 此欄不會出現在預設格線中，但可以透過變更欄版面配置來新增。 |
 | [!UICONTROL Created At] | 建立共用目錄的日期和時間。 |
 | [!UICONTROL Created By] | 建立共用目錄之存放區管理員的名字和姓氏。 |
-| [!UICONTROL Action] | 列出套用至所選目錄的動作。 選項： `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
+| [!UICONTROL Action] | 列出可套用至所選目錄的動作。 選項： `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
 
 {style="table-layout:auto"}

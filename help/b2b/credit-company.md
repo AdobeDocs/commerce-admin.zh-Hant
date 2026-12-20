@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1228'
 ht-degree: 0%
@@ -202,8 +202,7 @@ ht-degree: 0%
 
 ## 最佳實務
 
-* &#x200B;
-  * **信用政策管理** — 管理公司信用時，請依據客戶付款記錄與業務關係，建立設定信用額度的明確政策。 定期複查未結餘額與付款模式，以評估風險，並一律以詳細的稽核理由來記錄信用設定的變更。
+* **信用政策管理** — 管理公司信用時，請依據客戶付款記錄與業務關係，建立設定信用額度的明確政策。 定期複查未結餘額與付款模式，以評估風險，並一律以詳細的稽核理由來記錄信用設定的變更。
 
 迅速處理付款，以維持正確的餘額，並確保信用幣別設定與每個公司的主要業務營運一致。
 

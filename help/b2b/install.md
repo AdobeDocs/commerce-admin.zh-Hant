@@ -36,7 +36,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1322'
 ht-degree: 0%
@@ -80,7 +80,7 @@ Adobe Commerce B2B擴充功能`magento/extension-b2b`適用於所有受支援的
 
 >[!ENDSHADEBOX]
 
-使用撰寫器安裝B2B擴充功能(`magento/b2b-extension`)。 此擴充功能是撰寫器中繼資料，其中包括可為Adobe Commerce執行個體啟用B2B功能的模組集合。 如需包含的模組清單，請參閱[B2B封裝](packages.md)。
+使用撰寫器安裝B2B擴充功能(`magento/extension-b2b`)。 此擴充功能是撰寫器中繼資料，其中包括可為Adobe Commerce執行個體啟用B2B功能的模組集合。 如需包含的模組清單，請參閱[B2B封裝](packages.md)。
 
 >[!BEGINTABS]
 
@@ -218,7 +218,7 @@ Adobe Commerce B2B擴充功能使用MySQL進行訊息佇列管理。 下表列�
 
 - `--batch-size <value>` — 可讓您限制消費者使用的系統資源（CPU、記憶體）。 使用較小的批次會減少資源使用量，因此會導致處理變慢。  若指定，佇列中的訊息會以`<value>`批次（每批次）使用。 此選項僅適用於批次取用者。 如果未定義`--batch-size`，則批次取用者會接收佇列中所有可用的訊息。
 
-如需其他組態選項的詳細資訊，請參閱[特定組態](https://experienceleague.adobe.com//en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues?lang=zh-Hant#specific-configuration)。
+如需其他組態選項的詳細資訊，請參閱[特定組態](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues#specific-configuration)。
 
 ### 啟動訊息取用者
 
