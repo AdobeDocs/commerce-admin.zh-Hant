@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1263'
 ht-degree: 0%
 ---
 # 安全性掃描
@@ -50,7 +50,7 @@ ht-degree: 0%
 - 存取追蹤及監控網站進度的歷史安全性報告。
 - 存取顯示成功和失敗檢查的掃描報告，並附上任何建議的動作。
 
-安全性掃描工具可從[Commerce/Magento帳戶](../getting-started/commerce-account-create.md)的儀表板中免費取得。 如需技術資訊，請參閱&#x200B;_雲端基礎結構上的Commerce指南_&#x200B;中的[設定安全性掃描工具](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool)。
+安全性掃描工具可從[Commerce/Magento帳戶](../getting-started/commerce-account-create.md)的儀表板中免費取得。 如需技術資訊，請參閱&#x200B;_雲端基礎結構上的Commerce指南_&#x200B;中的[設定安全性掃描工具](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool)。
 
 ![安全性掃描工具](./assets/magento-security-scan.png){width="600" zoomable="yes"}
 
@@ -72,7 +72,7 @@ ht-degree: 0%
    1. 讀取&#x200B;**[!UICONTROL Terms and Conditions]**。
    1. 按一下&#x200B;**[!UICONTROL Agree]**&#x200B;以繼續。
 
-3. 在&#x200B;_[!UICONTROL Monitored Websites]_&#x200B;頁面上，按一下&#x200B;**[!UICONTROL +Add Site]**。
+3. 在&#x200B;_[!UICONTROL Monitored Websites]_頁面上，按一下&#x200B;**[!UICONTROL +Add Site]**。
 
    如果您有多個網站具有不同的網域，請為每個網域設定個別的掃描。
 
@@ -103,7 +103,7 @@ ht-degree: 0%
 
    1. 完成時，按一下&#x200B;**[!UICONTROL Save Configuration]**。
 
-1. 返回Commerce帳戶中的&#x200B;_[!UICONTROL Security Scan]_&#x200B;頁面，然後按一下&#x200B;**[!UICONTROL Verify Confirmation Code]**&#x200B;以建立網域的所有權。
+1. 返回Commerce帳戶中的&#x200B;_[!UICONTROL Security Scan]_頁面，然後按一下&#x200B;**[!UICONTROL Verify Confirmation Code]**以建立網域的所有權。
 
 >[!TAB PWA店面]
 
@@ -145,7 +145,7 @@ ht-degree: 0%
 
       建置流程完成後，變更將會部署至您的PWA店面。
 
-1. 返回Commerce帳戶中的&#x200B;_[!UICONTROL Security Scan]_&#x200B;頁面，然後按一下&#x200B;**[!UICONTROL Verify Confirmation Code]**&#x200B;以建立網域的所有權。
+1. 返回Commerce帳戶中的&#x200B;_[!UICONTROL Security Scan]_頁面，然後按一下&#x200B;**[!UICONTROL Verify Confirmation Code]**以建立網域的所有權。
 
 >[!TAB AEM店面]
 
@@ -178,7 +178,7 @@ ht-degree: 0%
 
    建置流程完成後，變更將會部署至您的AEM商店前面。
 
-1. 返回Commerce帳戶中的&#x200B;_[!UICONTROL Security Scan]_&#x200B;頁面，然後按一下&#x200B;**[!UICONTROL Verify Confirmation Code]**&#x200B;以建立網域的所有權。
+1. 返回Commerce帳戶中的&#x200B;_[!UICONTROL Security Scan]_頁面，然後按一下&#x200B;**[!UICONTROL Verify Confirmation Code]**以建立網域的所有權。
 
 >[!ENDTABS]
 
@@ -204,7 +204,11 @@ ht-degree: 0%
 
 1. 輸入您想要接收已完成掃描和安全更新通知的&#x200B;**[!UICONTROL Email Address]**。
 
-   ![電子郵件地址](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>只有設定網站掃描的帳戶才能在[安全性掃描器表板](https://account.magento.com/scanner/websites/grid/)中檢視其報告。 其他使用者可以設定自己的掃描，以線上上檢視報告。 若要透過電子郵件共用掃描報告，請在設定自動掃描時，於&#x200B;**[!UICONTROL Receive report notifications and security updates at]**&#x200B;欄位中指定收件者。
+
+    ！[電子郵件地址](./assets/scan-notification-email.png){width=&quot;400&quot; zoomable=&quot;yes&quot;}
 
 1. 完成時，按一下&#x200B;**[!UICONTROL Submit]**。
 
@@ -237,7 +241,7 @@ ht-degree: 0%
 
 若要管理已識別為誤判的掃描失敗，請遵循下列步驟：
 
-1. 從&#x200B;_[!UICONTROL Monitored Websites]_&#x200B;頁面，按一下您要管理之網站的&#x200B;**[!UICONTROL View Report]**。
+1. 從&#x200B;_[!UICONTROL Monitored Websites]_頁面，按一下您要管理之網站的&#x200B;**[!UICONTROL View Report]**。
 
 1. 在報表檢視中，找出要標籤為誤判的失敗掃描。
 
@@ -247,13 +251,13 @@ ht-degree: 0%
 
 1. 按一下&#x200B;**[!UICONTROL Apply Changes]**&#x200B;儲存您的選擇。
 
-略過的掃描失敗會移至&#x200B;_[!UICONTROL Ignored Results]_&#x200B;區段，並從您的風險分數中排除。
+略過的掃描失敗會移至&#x200B;_[!UICONTROL Ignored Results]_區段，並從您的風險分數中排除。
 
 ### 停止忽略掃描失敗
 
 如果您需要將先前忽略的掃描失敗還原到使用中監視，請遵循下列步驟：
 
-1. 在報表檢視中，捲動至&#x200B;_[!UICONTROL Ignored Results]_&#x200B;區段。
+1. 在報表檢視中，捲動至&#x200B;_[!UICONTROL Ignored Results]_區段。
 
 1. 按一下&#x200B;**[!UICONTROL Stop Ignoring]**&#x200B;以取得您要還原的掃描失敗。
 
@@ -261,7 +265,7 @@ ht-degree: 0%
 
 1. 按一下&#x200B;**[!UICONTROL Apply Changes]**&#x200B;儲存您的選擇。
 
-掃描失敗會移回&#x200B;_[!UICONTROL Failed Scans]_&#x200B;區段，並包含在您的風險分數中。
+掃描失敗會移回&#x200B;_[!UICONTROL Failed Scans]_區段，並包含在您的風險分數中。
 
 ### 檢視略過的掃描失敗
 
