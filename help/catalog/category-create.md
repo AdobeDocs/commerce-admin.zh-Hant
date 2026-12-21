@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
+source-git-commit: f9328d84176d537c56109420039f13ef196f869f
 workflow-type: tm+mt
-source-wordcount: 1165
+source-wordcount: '1278'
 ht-degree: 0%
-
 ---
-
 # 建立類別
 
 型錄的類別結構就像上下顛倒的樹狀結構，其根位於頂端。 樹狀結構的每個區段都可以展開和摺疊。 任何停用或隱藏的類別都會呈現灰色。 第一層級的類別（在[根](category-root.md)之下）通常會顯示為[主功能表](navigation-top.md)中的選項。 您可以根據組態中設定的最大選單深度，視需要建立任意數量的其他子類別。 類別可以拖放至樹狀結構中的其他位置。 類別ID編號會顯示在頁面頂端類別名稱后的括弧中。
@@ -55,7 +53,7 @@ ht-degree: 0%
 
 ### 類別結構
 
-主功能表中的類別結構可能會影響客戶體驗和效能。 作為最佳實務，您應該識別一個首要的頂層類別，並避免有其他具有相同名稱的類別。 例如，不要將多個類別的「小孩」組織在不同部門，例如`Clothing/Kids`、`Shoes/Kids`、`Accessories/Kids`。 建立最上層父類別`Kids`，然後視需要在下方建立子類別會更有效率。 請和類別結構保持一致，並對目錄中的所有產品型別使用相同的方法。
+主功能表中的類別結構可能會影響客戶體驗和效能。 作為最佳實務，請識別一個總體頂層類別，並避免有其他具有相同名稱的類別。 例如，不要將多個類別的「小孩」組織在不同部門，例如`Clothing/Kids`、`Shoes/Kids`、`Accessories/Kids`。 建立最上層父類別`Kids`，然後視需要在下方建立子類別會更有效率。 請和類別結構保持一致，並對目錄中的所有產品型別使用相同的方法。
 
 ### 商業規則和自動化
 
@@ -83,7 +81,7 @@ ht-degree: 0%
 
 1. 在&#x200B;_管理員_&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Catalog]** > **[!UICONTROL Categories]**。
 
-1. 設定&#x200B;**[!UICONTROL Store View]**&#x200B;以決定新類別在何處可用。
+1. 若要判斷新類別在何處可用，請設定&#x200B;**[!UICONTROL Store View]**。
 
 1. 在類別樹狀結構中，選取新類別的父類別。
 
@@ -145,17 +143,17 @@ ht-degree: 0%
    - `Static Block Only`
    - `Static Block and Products`
 
-1. 如果您希望類別頁面包含分層導覽的&#x200B;_`Filter by Attribute`_區段，請將&#x200B;**[!UICONTROL Anchor]**&#x200B;設為`Yes`。
+1. 如果您希望類別頁面包含分層導覽的&#x200B;_`Filter by Attribute`_區段，請將&#x200B;**[!UICONTROL Anchor]**設為`Yes`。
 
-1. 針對&#x200B;**[!UICONTROL Available Product Listing Sort By]**&#x200B;選項，選取一或多個可供客戶排序清單的可用值。 此設定不適用於[!DNL Live Search] [產品清單頁面Widget](https://experienceleague.adobe.com/zh-hant/docs/commerce/live-search/live-search-storefront/plp-styling)。
+1. 針對&#x200B;**[!UICONTROL Available Product Listing Sort By]**&#x200B;選項，選取一或多個可供客戶排序清單的可用值。 此設定不適用於[!DNL Live Search] [產品清單頁面Widget](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling)。
 
-   依預設，會包含所有可用的值。 取消選取&#x200B;**[!UICONTROL Use All]**&#x200B;核取方塊以變更選取專案。 例如，值可能包括：
+   依預設，會包含所有可用的值。 若要變更選取專案，請取消選取&#x200B;**[!UICONTROL Use All]**&#x200B;核取方塊。 例如，值可能包括：
 
    - `Position`
    - `Product Name`
    - `Price`
 
-1. 若要設定類別的預設排序順序，請選擇&#x200B;**[!UICONTROL Default Product Listing Sort By]**&#x200B;值。 此設定不適用於[!DNL Live Search] [產品清單頁面Widget](https://experienceleague.adobe.com/zh-hant/docs/commerce/live-search/live-search-storefront/plp-styling)。
+1. 若要設定類別的預設排序順序，請選擇&#x200B;**[!UICONTROL Default Product Listing Sort By]**&#x200B;值。 此設定不適用於[!DNL Live Search] [產品清單頁面Widget](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling)。
 
 1. 若要變更預設的分層導覽[價格步驟](navigation-layered.md#configure-price-navigation)設定，請執行下列動作：
 
@@ -219,7 +217,26 @@ ht-degree: 0%
 
    ![類別許可權](./assets/category-create-permissions.png){width="600" zoomable="yes"}
 
-## 步驟8：完成設計設定
+## 步驟8：指派自訂屬性值
+
+>[!NOTE]
+>
+>此功能適用於&#x200B;**雲端上的Adobe Commerce或透過[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview)與Adobe Commerce Optimizer整合的內部部署**。
+
+類別屬性是說明目錄中類別的欄位。 例如，類別可以有副標題或摘要。 當您設定類別時可用的屬性由存放區檢視設定決定。
+如需建立和管理這些屬性的詳細資訊，請參閱[類別屬性](categories-attributes.md)。
+
+1. 展開&#x200B;**[!UICONTROL Custom Attributes]**&#x200B;區段的![擴充選擇器](../assets/icon-display-expand.png)。
+
+1. 輸入或選取每個屬性的值：
+
+   - 在[!UICONTROL Text Field]或[!UICONTROL Text Area]中輸入文字。
+   - [!UICONTROL Yes/No]屬性的Select `Yes`或`No`。
+   - 輸入或選取[!UICONTROL Date]屬性的日期。
+
+1. 按一下&#x200B;**[!UICONTROL Save]**。
+
+## 步驟9：完成設計設定
 
 1. 展開&#x200B;**[!UICONTROL Design]**&#x200B;區段的![擴充選擇器](../assets/icon-display-expand.png)。
 
@@ -239,7 +256,7 @@ ht-degree: 0%
 
 1. ![Magento Open Source](../assets/open-source.svg) （僅限Magento Open Source）若要將設計更新排程在特定時段，請執行下列動作：
 
-   - 展開&#x200B;_[!UICONTROL Schedule Design Update]_&#x200B;區段。
+   - 展開&#x200B;_[!UICONTROL Schedule Design Update]_區段。
 
    - 使用行事曆（![行事曆圖示](../assets/icon-calendar.png)）選擇排程更新&#x200B;**[!UICONTROL from]**&#x200B;和&#x200B;**[!UICONTROL to]**&#x200B;日期。
 

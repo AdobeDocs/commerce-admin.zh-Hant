@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a3817847081e56272e3677dede02d992e760a2d4
+source-git-commit: 141c7ead6ed329ad6754227ab978abd9d6e44328
 workflow-type: tm+mt
-source-wordcount: 215
-ht-degree: 3%
-
+source-wordcount: '255'
+ht-degree: 2%
 ---
-
 # 類別概觀
 
 將產品加入目錄之前，您應該先建立目錄的基本類別結構。 可將產品指派給零個或多個類別。 通常，在新產品加入目錄之前，會預先建立類別。 不過，您也可以在建立產品時立即新增類別&#x200B;__。 目錄類別結構會反映在存放區的主功能表（或[頂端導覽](navigation-top.md)）中。
@@ -57,9 +55,11 @@ ht-degree: 3%
 >
 >受限制的管理員無權存取根類別，也無法建立子類別，除非他們有權存取所有網站。
 
+類別屬性提供其他欄位，可用於說明目錄中的類別。 當您設定類別時，可用的屬性會隨著存放區檢視設定而建立和管理。 若要深入瞭解，請參閱[類別屬性](categories-attributes.md)。
+
 ## 疑難排解資源
 
 如需疑難排解類別問題的說明，請參閱下列Commerce支援知識庫文章：
 
-- [類別變更未儲存](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
-- [主選單（類別）未顯示在已啟用Fastly的子頁面上](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-40708)
+- [類別變更未儲存](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
+- [主選單（類別）未顯示在已啟用Fastly的子頁面上](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-40708)
