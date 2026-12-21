@@ -56,7 +56,7 @@ ht-degree: 0%
 
 ## 管理類別屬性
 
-_[!UICONTROL Category Attributes]_頁面顯示類別可用的屬性。
+_[!UICONTROL Category Attributes]_&#x200B;頁面顯示類別可用的屬性。
 
 ![類別屬性格線](./assets/category-attributes-grid.png){width="600" zoomable="yes"}
 
@@ -71,7 +71,7 @@ _[!UICONTROL Category Attributes]_頁面顯示類別可用的屬性。
 
 {style="table-layout:auto"}
 
-使用[篩選控制項](../getting-started/admin-grid-controls.md)在格線中尋找類別屬性。 使用&#x200B;_[!UICONTROL Action]_欄中的&#x200B;**[!UICONTROL Select]**功能表管理屬性。
+使用[篩選控制項](../getting-started/admin-grid-controls.md)在格線中尋找類別屬性。 使用&#x200B;_[!UICONTROL Action]_&#x200B;欄中的&#x200B;**[!UICONTROL Select]**&#x200B;功能表管理屬性。
 
 ## 建立類別屬性
 
