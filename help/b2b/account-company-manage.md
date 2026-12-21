@@ -3,7 +3,7 @@ title: 管理公司帳戶
 description: 瞭解如何使用公司頁面和網格中可用的工具，為您的Adobe Commerce商店管理公司帳戶。
 exl-id: 9e125fc2-d20e-463e-a391-582fa0bcb68d
 feature: B2B, Companies, Configuration
-last-update: 2026-10-01
+last-update: 2026-12-19
 TQID: 'https://experienceleague.adobe.com/a4IAHlQLzc9pX6V2z8V9nLUaWToWizjdOomV7TfS7to'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
+source-git-commit: ad142d8727c7a0f9e1aad823bb595fb857580278
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
