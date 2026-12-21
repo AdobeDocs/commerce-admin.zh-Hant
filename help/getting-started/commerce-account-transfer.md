@@ -42,9 +42,9 @@ ht-degree: 0%
 >
 >下列步驟僅適用於同一組織內從一位使用者到另一位使用者的標準授權轉移。
 >
->如果您的轉讓涉及新合約或組織變更，例如重組、合併或收購，請參閱[因重組而轉讓授權](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25234)或[提交支援要求](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)。 加入您的合約詳細資料，讓Adobe Commerce支援人員能夠評估您的帳戶結構。
+>如果您的轉讓涉及新合約或組織變更，例如重組、合併或收購，請參閱[因重組而轉讓授權](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-25234)或[提交支援要求](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)。 加入您的合約詳細資料，讓Adobe Commerce支援人員能夠評估您的帳戶結構。
 
-下列資訊說明Adobe Commerce帳戶(MAGEID)的轉移程式。 其中不包含雲端基礎結構專案所有權或[!DNL New Relic]所有權的變更Adobe Commerce。 如需有關雲端專案存取許可權的詳細資訊，請參閱&#x200B;_雲端基礎結構上的Commerce指南_&#x200B;中的[管理使用者存取許可權](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access)。
+下列資訊說明Adobe Commerce帳戶(MAGEID)的轉移程式。 其中不包含雲端基礎結構專案所有權或[!DNL New Relic]所有權的變更Adobe Commerce。 如需有關雲端專案存取許可權的詳細資訊，請參閱&#x200B;_雲端基礎結構上的Commerce指南_&#x200B;中的[管理使用者存取許可權](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/project/user-access)。
 
 >[!IMPORTANT]
 >
@@ -52,7 +52,7 @@ ht-degree: 0%
 >
 >開始帳戶轉移之前，請先檢閱Marketplace擴充功能。 擴充功能和存取金鑰會與影像ID建立關聯。 傳輸開始時，將無法存取「共用存取」下購買的擴充功能。 標準帳戶轉帳程式不會將擴充功能的購買轉帳到其他帳戶；您可能需要申請退款，並根據預定帳戶重新購買擴充功能。 如果您的轉讓屬於授權重組的一部分，請聯絡Adobe Commerce支援以確認是否適用單獨的轉讓流程。
 >
->在要求帳戶轉移之前，請確定新擁有者從[他們的 [!DNL Commerce Marketplace] 帳戶](https://commercemarketplace.adobe.com/sales/order/history/)擷取購買的訂單ID，並向[[!DNL Commerce Marketplace] 團隊](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)要求退款。 擴充功能購買無法轉移到其他帳戶。
+>在要求帳戶轉移之前，請確定新擁有者從[他們的 [!DNL Commerce Marketplace] 帳戶](https://commercemarketplace.adobe.com/sales/order/history/)擷取購買的訂單ID，並向[[!DNL Commerce Marketplace] 團隊](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)要求退款。 擴充功能購買無法轉移到其他帳戶。
 >
 >此外，計畫為接收MAGE ID產生新的存取金鑰，並更新您的部署所使用的Composer認證。 在開始帳戶轉移之前，請先完成適用的擴充功能和主要步驟。
 
@@ -164,7 +164,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->如果您無法存取目前所有者的電子郵件，請要求您的IT團隊為您公司電子郵件系統中的帳戶電子郵件地址設定電子郵件轉寄。 如果無法設定電子郵件轉寄，請確定新帳戶擁有者擁有Adobe ID，然後[提交支援要求](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)，其中包含啟動帳戶轉送所需的全部詳細資料。
+>如果您無法存取目前所有者的電子郵件，請要求您的IT團隊為您公司電子郵件系統中的帳戶電子郵件地址設定電子郵件轉寄。 如果無法設定電子郵件轉寄，請確定新帳戶擁有者擁有Adobe ID，然後[提交支援要求](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)，其中包含啟動帳戶轉送所需的全部詳細資料。
 
 1. 導覽至[account.adobe.com](https://account.adobe.com/)並完成Adobe登入。
 
@@ -207,17 +207,17 @@ ht-degree: 0%
 ## 需要您的帳戶轉帳協助嗎？
 
 如果符合下列任何條件，請提交Adobe Commerce支援票證：
-* 您的授權轉讓涉及新合約或組織變更，例如重組、重組、合併或收購。 如需指導，請參閱[由於重組而轉移授權](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25234)。
+* 您的授權轉讓涉及新合約或組織變更，例如重組、重組、合併或收購。 如需指導，請參閱[由於重組而轉移授權](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-25234)。
 * 上述傳輸型別均不符合您的情況。
 * 您無法存取目前所有者的電子郵件地址，且您的IT團隊無法設定電子郵件轉寄。
 
-在您的[支援要求](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)中，說明為何您的傳輸不屬於標準傳輸型別。 包括您擁有的任何合約詳細資料，以及目前擁有者和新擁有者的MAGEID、Adobe ID和相關聯的電子郵件地址（如果已知）。
+在您的[支援要求](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)中，說明為何您的傳輸不屬於標準傳輸型別。 包括您擁有的任何合約詳細資料，以及目前擁有者和新擁有者的MAGEID、Adobe ID和相關聯的電子郵件地址（如果已知）。
 
 ## 最後步驟
 
 完成[新Adobe ID和電子郵件變更](#new-adobe-id-and-email-change)、[僅電子郵件變更](#email-change)或[Adobe ID帳戶切換](#adobe-id-account-switch)程式後，請完成這些步驟。
 
-1. 作為新擁有者，[提交支援要求](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)。
+1. 作為新擁有者，[提交支援要求](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)。
 
    包含下列詳細資料：
 
