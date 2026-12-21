@@ -29,14 +29,20 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55f9389c51fd4e1f9aa2475ad999c79f5f7f00df
+source-git-commit: 3fc2ca341785d1b5c03897794c49501b73338c85
 workflow-type: tm+mt
-source-wordcount: '1677'
+source-wordcount: '1836'
 ht-degree: 0%
 ---
 # 轉移Adobe Commerce帳戶
 
 隨著業務責任變更，您可能需要將您的Adobe Commerce帳戶轉移給新所有者或其他電子郵件地址。 此轉移需要變更與帳戶相關聯的主要使用者電子郵件。
+
+>[!NOTE]
+>
+>下列步驟僅適用於同一組織內從一位使用者到另一位使用者的標準授權轉移。
+>
+>如果您的轉讓涉及新合約或組織變更，例如重組、合併或收購，請參閱[因重組而轉讓授權](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-25234)或[提交支援要求](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)。 加入您的合約詳細資料，讓Adobe Commerce支援人員能夠評估您的帳戶結構。
 
 下列資訊說明Adobe Commerce帳戶(MAGEID)的轉移程式。 其中不包含雲端基礎結構專案所有權或[!DNL New Relic]所有權的變更Adobe Commerce。 如需有關雲端專案存取許可權的詳細資訊，請參閱&#x200B;_雲端基礎結構上的Commerce指南_&#x200B;中的[管理使用者存取許可權](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/project/user-access)。
 
@@ -198,11 +204,14 @@ ht-degree: 0%
 
 新擁有者驗證電子郵件地址後，請繼續[最後步驟](#final-steps)，以便Adobe Commerce支援可以更新帳戶記錄，例如[[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/)設定檔。
 
-## 需要協助處理您的帳戶轉帳?**
+## 需要您的帳戶轉帳協助嗎？
 
-如果上述傳輸型別均不符合您的情況，或您無法存取目前所有者的電子郵件地址，請提交Adobe Commerce支援票證。
+如果符合下列任何條件，請提交Adobe Commerce支援票證：
+* 您的授權轉讓涉及新合約或組織變更，例如重組、重組、合併或收購。 如需指導，請參閱[由於重組而轉移授權](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-25234)。
+* 上述傳輸型別均不符合您的情況。
+* 您無法存取目前所有者的電子郵件地址，且您的IT團隊無法設定電子郵件轉寄。
 
-在您的請求中，說明哪種傳輸型別不適用，以及目前所有者的電子郵件是否可供存取。 包括目前和新擁有者的MAGEID、Adobe ID和相關電子郵件地址（如果已知）。 Adobe支援可檢閱您的情況，並就後續步驟為您提供建議。
+在您的[支援要求](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)中，說明為何您的傳輸不屬於標準傳輸型別。 包括您擁有的任何合約詳細資料，以及目前擁有者和新擁有者的MAGEID、Adobe ID和相關聯的電子郵件地址（如果已知）。
 
 ## 最後步驟
 
