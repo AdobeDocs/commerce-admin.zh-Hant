@@ -43,7 +43,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->此功能適用於&#x200B;**雲端上的Adobe Commerce或透過[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview)與Adobe Commerce Optimizer整合的內部部署**。
+>此功能適用於&#x200B;**雲端上的Adobe Commerce或透過[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/overview)與Adobe Commerce Optimizer整合的內部部署**。
 
 類別屬性是用於描述目錄中的類別的其他欄位。 例如，您可以為類別子標題或摘要新增欄位。 存放區設定會定義當您設定類別時可用的屬性。
 

@@ -145,7 +145,7 @@ ht-degree: 0%
 
 1. 如果您希望類別頁面包含分層導覽的&#x200B;_`Filter by Attribute`_區段，請將&#x200B;**[!UICONTROL Anchor]**&#x200B;設為`Yes`。
 
-1. 針對&#x200B;**[!UICONTROL Available Product Listing Sort By]**&#x200B;選項，選取一或多個可供客戶排序清單的可用值。 此設定不適用於[!DNL Live Search] [產品清單頁面Widget](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling)。
+1. 針對&#x200B;**[!UICONTROL Available Product Listing Sort By]**&#x200B;選項，選取一或多個可供客戶排序清單的可用值。 此設定不適用於[!DNL Live Search] [產品清單頁面Widget](https://experienceleague.adobe.com/zh-hant/docs/commerce/live-search/live-search-storefront/plp-styling)。
 
    依預設，會包含所有可用的值。 若要變更選取專案，請取消選取&#x200B;**[!UICONTROL Use All]**&#x200B;核取方塊。 例如，值可能包括：
 
@@ -153,7 +153,7 @@ ht-degree: 0%
    - `Product Name`
    - `Price`
 
-1. 若要設定類別的預設排序順序，請選擇&#x200B;**[!UICONTROL Default Product Listing Sort By]**&#x200B;值。 此設定不適用於[!DNL Live Search] [產品清單頁面Widget](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling)。
+1. 若要設定類別的預設排序順序，請選擇&#x200B;**[!UICONTROL Default Product Listing Sort By]**&#x200B;值。 此設定不適用於[!DNL Live Search] [產品清單頁面Widget](https://experienceleague.adobe.com/zh-hant/docs/commerce/live-search/live-search-storefront/plp-styling)。
 
 1. 若要變更預設的分層導覽[價格步驟](navigation-layered.md#configure-price-navigation)設定，請執行下列動作：
 
@@ -221,7 +221,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->此功能適用於&#x200B;**雲端上的Adobe Commerce或透過[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview)與Adobe Commerce Optimizer整合的內部部署**。
+>此功能適用於&#x200B;**雲端上的Adobe Commerce或透過[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/zh-hant/docs/commerce/aco-optimizer-connector/overview)與Adobe Commerce Optimizer整合的內部部署**。
 
 類別屬性是說明目錄中類別的欄位。 例如，類別可以有副標題或摘要。 當您設定類別時可用的屬性由存放區檢視設定決定。
 如需建立和管理這些屬性的詳細資訊，請參閱[類別屬性](categories-attributes.md)。
