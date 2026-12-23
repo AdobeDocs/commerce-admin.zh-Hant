@@ -29,9 +29,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 6a973605e6ddafea6237509e28d0b42b699d3355
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '288'
 ht-degree: 3%
 ---
 # [!UICONTROL Customers] > [!UICONTROL Wish List]
@@ -52,6 +52,7 @@ ht-degree: 3%
 |--- |--- |--- |
 | [!UICONTROL Enabled] | 存放區檢視 | 為您的存放區啟用希望清單模組。 選項： `Yes` / `No` |
 | [!UICONTROL Show in Sidebar] | 存放區檢視 | 指定側邊欄中希望清單的可見性。 <br/>選項： `Yes` / `No` |
+| [!UICONTROL Allow Out-of-Stock Products in Wish Lists] | 網站 | ![Adobe Commerce](../../assets/adobe-logo.svg) （僅限Adobe Commerce as a Cloud Service）決定購物者是否可將無庫存產品加入願望清單。 此設定只會影響願望清單行為。 這不會變更目錄可見性或產品銷售性。 選項： `Yes` / `No` |
 | [!UICONTROL Enable Multiple Wish Lists] | 存放區檢視 | ![Adobe Commerce](../../assets/adobe-logo.svg) （僅限Adobe Commerce）設為`Yes`時，可讓客戶建立及維護多個願望清單。 選項： `Yes` / `No` |
 | [!UICONTROL Number of Multiple Wish Lists] | 存放區檢視 | ![Adobe Commerce](../../assets/adobe-logo.svg) （僅限Adobe Commerce）如果已啟用多個希望清單，可決定客戶可與其帳戶關聯的希望清單數量上限。 |
 
