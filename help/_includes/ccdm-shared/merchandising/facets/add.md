@@ -1,12 +1,12 @@
 ---
-source-git-commit: c5e3739c5246f77fb7e601d31f0e20485911775d
+source-git-commit: c38e798aa6f2c49b715d3a442827292ce7f73590
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.zh-Hant/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -28,7 +28,7 @@ This includes related images in help/assets/ccdm-shared/.
    - 在&#x200B;*Facets屬性*&#x200B;清單中，選擇您要用作Facet的產品屬性，然後按一下&#x200B;**新增**。
    - 若要尋找特定的產品屬性，請在&#x200B;*搜尋*&#x200B;方塊中輸入屬性名稱的前幾個字元。 然後，按一下&#x200B;**新增**。
 
-   Facet已新增至&#x200B;*動態Facet*&#x200B;清單底部，且&#x200B;*發佈變更*&#x200B;按鈕可供使用。
+   Facet已新增至&#x200B;*動態Facet*&#x200B;清單的底部。
 
 1. 如果找不到您要新增的Facet，請使用[中繼資料API](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"}設定`filterable`引數：
 
@@ -71,12 +71,8 @@ This includes related images in help/assets/ccdm-shared/.
 1. 在清單中尋找Facet，然後按一下（![更多選取器](/help/assets/ccdm-shared/recommendations/btn-more.png)）更多選取器。
 1. 按一下&#x200B;**刪除**。
 1. 提示確認時，按一下&#x200B;**刪除Facet**。
-多面在變更發佈後會從店面中移除。
 
-## 發佈變更
-
-1. 若要以您的變更更新店面，請按一下&#x200B;**[!UICONTROL Publish]**。
-1. 請等候約15分鐘，讓更新出現在您的商店中。
+   刪除的多面會立即從店面消失。
 
 ## 其他資訊
 
